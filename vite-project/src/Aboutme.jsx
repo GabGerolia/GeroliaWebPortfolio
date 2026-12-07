@@ -15,7 +15,7 @@ function Aboutme(){
                     <p className="header">Hi! My name is <span>John Gabriel Gerolia</span>.</p><br/>
                     <p id="description">BSIT Graduate year 2025. Currently Employed at <b>Vinculum Technologies Corporation</b> a Security System Integrator Company!</p><br/>
                     <p id="description">I am responsible of designing, planning, and documenting security systems, and I also do programming as a hobby sometimes</p><br/>
-                    <p id="description">Below are my capstone project and mini projects I made in short amount of time. Also my contacts</p><br />
+                    <p id="description">Below are my capstone project and mini projects I made in short amount of time when I was a student.</p><br />
                     <a href="/GEROLIA-RESUME.pdf" download>
                     <button className="Resumebtn">
                         Resume 
